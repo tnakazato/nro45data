@@ -47,7 +47,7 @@ jobs:
               uses: dciborow/action-pylint@0.1.1
               with:
                   workdir: "."
-                  pylint-args: "--ignore=reduce-casa.py"
+                  pylint_args: "--ignore=reduce-casa.py"
             - name: Flake8
               uses: reviewdog/action-flake8@v3
               with:
